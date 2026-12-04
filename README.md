@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/JithxWorks/Leetcodes/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/JithxWorks/Leetcodes/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JithxWorks/Leetcodes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/JithxWorks/Leetcodes/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/JithxWorks/Leetcodes/tree/master/0268-missing-number) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/JithxWorks/Leetcodes/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/JithxWorks/Leetcodes/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/JithxWorks/Leetcodes/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/JithxWorks/Leetcodes/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/JithxWorks/Leetcodes/tree/master/0032-longest-valid-parentheses) |
@@ -410,4 +412,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/JithxWorks/Leetcodes/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/JithxWorks/Leetcodes/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
