@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/JithxWorks/Leetcodes/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/JithxWorks/Leetcodes/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JithxWorks/Leetcodes/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/JithxWorks/Leetcodes/tree/master/0027-remove-element) |
 | [0217-contains-duplicate](https://github.com/JithxWorks/Leetcodes/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/JithxWorks/Leetcodes/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/JithxWorks/Leetcodes/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JithxWorks/Leetcodes/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/JithxWorks/Leetcodes/tree/master/0027-remove-element) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/JithxWorks/Leetcodes/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/JithxWorks/Leetcodes/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/JithxWorks/Leetcodes/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
