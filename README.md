@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/JithxWorks/Leetcodes/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/JithxWorks/Leetcodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/JithxWorks/Leetcodes/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/JithxWorks/Leetcodes/tree/master/0119-pascals-triangle-ii) |
 | [0217-contains-duplicate](https://github.com/JithxWorks/Leetcodes/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/JithxWorks/Leetcodes/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/JithxWorks/Leetcodes/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/JithxWorks/Leetcodes/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/JithxWorks/Leetcodes/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/JithxWorks/Leetcodes/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/JithxWorks/Leetcodes/tree/master/0119-pascals-triangle-ii) |
 | [0486-predict-the-winner](https://github.com/JithxWorks/Leetcodes/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/JithxWorks/Leetcodes/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/JithxWorks/Leetcodes/tree/master/0877-stone-game) |
